@@ -1,0 +1,22 @@
+{
+  "title": "MGNREGA Bihar District Dashboard",
+  "selectDistrict": "-- Select a District --",
+  "loading": "Loading CSV data...",
+  "selectPrompt": "Select a district to view its performance data.",
+  "comparison": "District-wise Comparison",
+  "districtA": "District A",
+  "districtB": "District B",
+  "comparePrompt": "Please select two districts to compare.",
+  "District – Performance Overview": "District – Performance Overview",
+  "District Performance Overview": "District Performance Overview",
+  "Chart Type:": "Chart Type:",
+  "Metrics:": "Metrics:",
+  "Bar": "Bar",
+  "Line": "Line",
+  "Total Expenditure (₹)": "Total Expenditure (₹)",
+  "Total Wages (₹)": "Total Wages (₹)",
+  "Persondays Generated": "Persondays Generated",
+  "Households Worked": "Households Worked",
+  "Show Less Months": "Show Less Months",
+  "Show All Months": "Show All Months"
+}

@@ -1,0 +1,22 @@
+{
+  "title": "मनरेगा बिहार जिला डैशबोर्ड",
+  "selectDistrict": "-- कोई जिला चुनें --",
+  "loading": "डेटा लोड हो रहा है...",
+  "selectPrompt": "जिले का चयन करें ताकि उसके प्रदर्शन डेटा देखें।",
+  "comparison": "जिला-वार तुलना",
+  "districtA": "जिला A",
+  "districtB": "जिला B",
+  "comparePrompt": "कृपया तुलना के लिए दो जिले चुनें।",
+  "District – Performance Overview": "जिला – प्रदर्शन अवलोकन",
+  "District Performance Overview": "जिला प्रदर्शन अवलोकन",
+  "Chart Type:": "चार्ट प्रकार:",
+  "Metrics:": "मापदंड:",
+  "Bar": "बार चार्ट",
+  "Line": "लाइन चार्ट",
+  "Total Expenditure (₹)": "कुल व्यय (₹)",
+  "Total Wages (₹)": "कुल मजदूरी (₹)",
+  "Persondays Generated": "उत्पन्न मानव-दिवस",
+  "Households Worked": "काम करने वाले परिवार",
+  "Show Less Months": "कम महीने दिखाएं",
+  "Show All Months": "सभी महीने दिखाएं"
+}
